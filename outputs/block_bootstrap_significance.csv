@@ -1,0 +1,7 @@
+metric,value
+Observed MAE improvement,0.04720964343642253
+95% block-bootstrap lower bound,0.03313355826496131
+95% block-bootstrap upper bound,0.06141666727294576
+Probability improvement is positive,1.0
+Fraction of test rows where model is better,0.62123859444768
+Number of device-hour blocks,90.0
